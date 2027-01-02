@@ -7,7 +7,7 @@ Ages 1 to 8, with two class levels:
 - 啓幼級 · 1–6岁
 - 初小級 · 7–8岁
 
-Bible focus: Abraham, Noah, David, Daniel, Peter, and 1 John 5:4.
+Bible focus: God’s call and promises to Abram, later named Abraham, and 1 John 5:4.
 
 ## Open the lesson
 
@@ -19,7 +19,7 @@ Use the fullscreen button, or press `F`, when you teach with a projector.
 
 1. 首页 — start class and choose the age level
 2. 赞美 — practise three worship songs
-3. 故事 — five faith stories and a takeaway
+3. 故事 — God’s words to Abram, from the call to the new name, and a takeaway
 4. 金句 — memory verse and verse-path game
 5. 游戏 — word search, Bible trivia, and verse scramble
 6. 抄写 — copy the memory verse
